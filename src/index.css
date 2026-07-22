@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #3b82f6;
+  --primary-hover: #2563eb;
+  --secondary-color: #64748b;
+  --secondary-hover: #475569;
+  --accent-color: #8b5cf6;
+  --accent-hover: #7c3aed;
+  
+  --bg-gradient: linear-gradient(135deg, #f0f4f8 0%, #dbeafe 100%);
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --card-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.08);
+  --card-border: 1px solid rgba(255, 255, 255, 0.4);
+  
+  --text-color: #1e293b;
+  --text-muted: #64748b;
+  --border-color: rgba(226, 232, 240, 0.8);
+  --error-color: #ef4444;
+  --error-bg: #fee2e2;
+
+  /* Category colors */
+  --color-food: #ff6b6b;
+  --color-fuel: #4dabf7;
+  --color-leisure: #ffd43b;
+  --color-authorities: #20c997;
+  --color-other: #b197fc;
+
+  font-family: 'Rubik', system-ui, -apple-system, sans-serif;
+  color: var(--text-color);
+  background: var(--bg-gradient);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-color: #60a5fa;
+    --primary-hover: #3b82f6;
+    --secondary-color: #94a3b8;
+    --secondary-hover: #64748b;
+    --accent-color: #a78bfa;
+    --accent-hover: #8b5cf6;
+    
+    --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    --card-bg: rgba(30, 41, 59, 0.7);
+    --card-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    --card-border: 1px solid rgba(255, 255, 255, 0.05);
+    
+    --text-color: #f8fafc;
+    --text-muted: #94a3b8;
+    --border-color: rgba(51, 65, 85, 0.8);
+    --error-color: #f87171;
+    --error-bg: rgba(127, 29, 29, 0.4);
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  direction: rtl;
+  text-align: right;
+  display: flex;
+  justify-content: center;
+  overflow-x: hidden;
+  background-attachment: fixed;
+}
+
+#root {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
