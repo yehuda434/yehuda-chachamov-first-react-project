@@ -1,5 +1,5 @@
 import React from 'react';
-import studentImg from '../assets/student_yehuda.jpg';
+import studentImg from '../assets/student_yehuda.JPG';
 
 export const AboutTab: React.FC = () => {
   return (
